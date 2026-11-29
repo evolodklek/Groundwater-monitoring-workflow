@@ -1,7 +1,4 @@
-# Modular-groundwater-monitoring-workflow-
- Python workflow for groundwater monitoring data: validation, GIS mapping (GeoPandas, Plotly), threshold flags and trend forecasts, delivered as an HTML dashboard.
-
-# Groundwater Monitoring Workflow: Chlorinated Hydrocarbons
+# Groundwater monitoring workflow for Chlorinated Hydrocarbons
 
 A modular Python workflow that turns raw groundwater-monitoring records into one validated dataset, maps, trend forecasts and an HTML dashboard. Developed for the Advanced Scientific Programming (Python) course at the University of Tübingen.
 
