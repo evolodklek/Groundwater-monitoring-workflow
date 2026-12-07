@@ -1,6 +1,3 @@
-# Group 3
-# Jakob, Sebastian, Vsevolod, Zihan
-
 import pandas as pd
 import numpy as np
 from affine import Affine
