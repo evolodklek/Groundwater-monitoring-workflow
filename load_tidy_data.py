@@ -1,6 +1,3 @@
-# Group 3
-# Jakob, Sebastian, Vsevolod, Zihan
-
 import glob
 import os
 import pandas as pd
