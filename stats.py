@@ -1,6 +1,3 @@
-# Group 3
-# Jakob, Sebastian, Vsevolod, Zihan
-
 import numpy as np
 from sklearn.metrics import r2_score, root_mean_squared_error
 import pandas as pd
