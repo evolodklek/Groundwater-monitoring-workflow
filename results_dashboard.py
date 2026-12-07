@@ -1,6 +1,3 @@
-# Group 3
-# Jakob, Sebastian, Vsevolod, Zihan
-
 """
 CHC Contamination Analysis: Results Dashboard
 
