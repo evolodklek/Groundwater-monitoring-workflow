@@ -1,6 +1,3 @@
-# Group 3
-# Jakob, Sebastian, Vsevolod, Zihan
-
 import matplotlib.pyplot as plt
 from matplotlib.colors import LogNorm
 import numpy as np
