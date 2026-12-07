@@ -1,6 +1,3 @@
-# Group 3
-# Jakob, Sebastian, Vsevolod, Zihan
-
 """
 CHC Contamination Analysis:
 1. Data Loading and Cleaning
