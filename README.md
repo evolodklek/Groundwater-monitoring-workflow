@@ -49,6 +49,26 @@ Chlorinated hydrocarbons (CHCs) were detected at a contaminated site in southwes
 | `prediction_plot.png` | Historical concentrations and forecast per well |
 | `dashboard.html` | Combined results dashboard |
 
+## Output illustrations
+
+All figures below are produced by `run_all_tasks.py` and saved in the `result/` folder.
+
+### Site map
+
+Total CHC concentration at the 11 monitoring wells on 2025-06-24 (log scale), on a hillshade made from the local DEM. The interactive version (`site_map.html`) has a date selector, marks VC detections with red circles and wells above 8,000 µg/L with red stars.
+
+![Static site map showing total CHC concentrations on 2025-06-24](result/site_map.png)
+
+### Trend analysis and forecast
+
+One subplot per well. The solid blue line shows the observed total CHC concentration, the dashed orange line connects the last observation to the linear-regression forecast, and the cross marks the forecast for 16 September 2026. Note that each subplot has its own y-axis scale.
+
+![Historical total CHC concentrations and forecast for 16.09.2026 for each well](result/prediction_plot.png)
+
+### Interactive outputs
+
+The Plotly figures  and the dashboard are interactive and cannot be displayed directly in this README. Download the files and open them in a browser.
+
 ## Key results
 
 - **VC detected** in 6 of 11 wells: B1, B2, B3, D1, D2 and GWM23.
